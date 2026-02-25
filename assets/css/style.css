@@ -1687,12 +1687,16 @@ textarea.form-input::-webkit-resizer {
   article {
     width: 520px;
     margin-inline: auto;
-    padding: 30px;
+    padding: 8px 30px 30px;
   }
 
   .article-title {
     font-weight: var(--fw-600);
     padding-bottom: 15px;
+  }
+
+  article>header {
+    margin-bottom: 10px;
   }
 
   .article-title::after {
@@ -2297,6 +2301,7 @@ textarea.form-input::-webkit-resizer {
 
   article {
     min-height: 100%;
+    padding-top: 52px;
   }
 
 
